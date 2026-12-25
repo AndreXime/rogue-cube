@@ -2,6 +2,8 @@
 
 FPS de sobrevivência em ondas, numa vila feita de blocos. O jogador anda em primeira pessoa, mata zumbis, junta moedas e gasta na loja entre as ondas. Morrer reinicia a run.
 
+[Screenshots](screenshots/README.md)
+
 ## Requisitos
 
 - Linux com servidor X11 (XWayland também serve)
@@ -63,3 +65,4 @@ Entre as ondas a loja vende armas, upgrades e perks. A fogueira no centro cura q
 - `assets/audio/` efeitos e música
 - `tests/` testes da lógica
 - `music/` scripts que geram a trilha e os efeitos
+- `screenshots/` capturas do jogo, listadas em [screenshots/README.md](screenshots/README.md)
