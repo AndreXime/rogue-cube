@@ -1,0 +1,7 @@
+mine
+logic_test
+shaders/*.spv
+tools/bin/
+music/output/
+*.tmp.wav
+.DS_Store
